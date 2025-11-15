@@ -26,11 +26,13 @@ Your job is to restore clean and correct markup.
 
 Once you’ve fixed the file:
 
-1. Create a new branch  
-2. Commit your corrections  
-3. Push the branch to the repository  
-4. Open a Pull Request  
-5. Merge it back into the main branch
+1. Fork repo into your account by clicking `fork` button in top right of the repo
+2. Clone into your machine by using the command `git clone https://github.com/SketchBrains/Git-and-GitHub-Challenge-3`
+3. Create a new branch  
+4. Commit your corrections  
+5. Push the branch to the repository  
+6. Open a Pull Request  
+7. Merge it back into the main branch
 
 ---
 
